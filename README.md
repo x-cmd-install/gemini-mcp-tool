@@ -37,7 +37,7 @@ Total: **9,537** lines of code across **73** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,325 · **Forks**: 205 · **Open issues**: 27 · **Contributors**: 5
+- **Stars**: 2,327 · **Forks**: 206 · **Open issues**: 27 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **9,537** lines of code across **73** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-12 | 1 | 2 | 4 | 0 | 3 | 2 |
-| 360d | 2025-12-14 | 5 | 6 | 17 | 8 | 5 | 10 |
-| last720d | 2024-12-19 | 6 | 11 | 20 | 17 | 10 | 51 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-13 | 1 | 2 | 4 | 0 | 3 | 2 |
+| 360d | 2025-12-15 | 5 | 6 | 17 | 8 | 5 | 10 |
+| last720d | 2024-12-20 | 6 | 11 | 20 | 17 | 10 | 51 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for gemini-mcp-tool lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:56:15Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:56:00Z._
