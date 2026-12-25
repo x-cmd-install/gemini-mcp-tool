@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.1.8"
   latestRelease: "v1.1.8"
   latestPrerelease: "v1.2.0-beta.1"
-  collectedAt: 2026-12-24T06:31:30Z
+  collectedAt: 2026-12-25T06:39:47Z
 timeline:
   created: 2025-06-29
   lastCommit: 2026-06-18
@@ -17,7 +17,7 @@ timeline:
 popularity:
   star: 2335
   watcher: 20
-  fork: 206
+  fork: 204
   release: 6
   contributor: 5
   pullRequest: 67
@@ -29,7 +29,7 @@ language:
 totalBytes: 201843
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 0
     mergedPR: 0
     openPR: 1
@@ -37,7 +37,7 @@ recent:
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 0
     mergedPR: 0
     openPR: 1
@@ -45,7 +45,7 @@ recent:
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 0
     mergedPR: 0
     openPR: 1
@@ -53,7 +53,7 @@ recent:
     openIssue: 1
     commit: 0
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 0
     mergedPR: 0
     openPR: 3
@@ -61,7 +61,7 @@ recent:
     openIssue: 3
     commit: 0
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 5
     mergedPR: 6
     openPR: 16
@@ -69,7 +69,7 @@ recent:
     openIssue: 4
     commit: 10
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 6
     mergedPR: 11
     openPR: 20
@@ -85,7 +85,7 @@ total:
   commit: 51
 ---
 path: /home/runner/.x-repo/github.com/jamubc/gemini-mcp-tool
-collectedAt: 2026-12-24T06:31:31Z
+collectedAt: 2026-12-25T06:39:48Z
 loc:
   Json:
     code: 5267
